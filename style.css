@@ -1,0 +1,114 @@
+body {
+font-family: Arial, sans-serif;
+background: #f2f2f2;
+margin: 0;
+padding: 0;
+}
+
+header {
+color: white;
+text-align: center;
+margin-bottom: 20px;
+background: rgba(2, 168, 85, 0.979);
+padding: 5px;
+margin: 0;
+width: 100%;
+margin-top: 0;
+}
+
+.imagem-canto {
+
+position: absolute;
+top: 20px;
+left: 10px;
+width: 60px;
+height: 60px;
+margin-left: 15px;
+filter: invert(1);
+}
+
+
+h1 {
+margin: 0;
+padding: 2px;
+}
+
+.subtitulo {
+color: rgb(255, 255, 255);
+}
+
+.filtros{
+display: flex;
+gap: 10px;
+justify-content: center;
+margin-bottom: 20px;    
+margin-top: 10px;
+}
+
+input, select {
+padding: 10px;
+font-size: 16px;
+}
+
+.lista {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 15px;
+}
+
+.card {
+background: rgba(131, 235, 183, 0.678);
+padding: 15px;
+border-radius: 8px;
+margin: 10px;
+box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.rodape {
+text-align: center;
+font-size: 12px;
+bottom: 10px;
+padding: 2px;
+width: 100%;
+}
+
+#formAdd{
+background: #ffffff;
+padding: 15px;
+margin: 20px auto;
+max-width: 400px;
+border-radius: 8px;
+box-shadow: 0 0 5px rgba(0,0,0,0.2);
+max-height: 600px;
+overflow: hidden;
+transition: max-height .4s ease, panding .3s ease;
+}
+
+#formAdd.hidden{
+max-height: 0;
+padding: 0 10px;
+
+}
+
+#formAdd input{
+display: block;
+width: 85%;
+margin: 5px;
+padding: 5px;
+}
+
+#formAdd select{
+display: block;
+width: 88.5%;
+margin: 5px;
+padding: 5px;
+}
+
+#formAdd h3{
+text-align: center;
+}
+
+.btnAdd{
+box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+

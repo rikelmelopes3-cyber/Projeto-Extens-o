@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Serviços Gratuitos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mapa de Serviços Gratuitos da Comunidade</h1>
+        <p class="subtitulo">Projeto acadêmico</p>   
+        <img src="oportunidade.png" alt="logotipo" class="imagem-canto">  
+    </header>   
+
+    <section class="filtros">
+        <input type="text" id="busca" placeholder="Buscar Serviço...">
+        <select id="categoria">
+            <option value="">Todas as categorias</option>
+            <option value="Assistência Social">Assistência Social</option>
+            <option value="Saúde">Saúde</option>
+            <option value="Emprego">Emprego</option>
+        </select>
+        <button id="btnAdd">Adicionar Serviço</button>
+    </section>
+    <div id="formAdd" class="hidden">
+        <h3> Adicionar Novo Serviço</h3>
+        <p id="erro" style="color: red;font-size: 14px; text-align: center;"></p>
+        <input id="addNome" type="text" placeholder="Nome do serviço">
+        <select id="addCategoria">
+            <option value="">Categoria</option>
+            <option value="Assistência Social">Assistência Social</option>
+            <option value="Saúde">Saúde</option>
+            <option value="Emprego">Emprego</option>
+        </select>
+        <input id="addEndereco" type="text" placeholder="Endereço">
+        <input id="addDescricao" type="text" placeholder="Descrição">
+        <input id="addLink" type="text" placeholder="Link">
+    <button id="btnSalvar"> Salvar</button>
+    </div>
+    <section id="lista-servicos" class="lista"></section>
+    <p class="rodape">Os serviços listados aqui são públicos e pertencem às instituições responsáveis. Este projeto tem finalidade educacional e apenas organiza informações já disponíveis publicamente.</p>
+   <script src="script.js"></script>
+</body>
+</html>
